@@ -1,69 +1,75 @@
-* Declaring a variable: `متغير س = 1؛`
+* Declaring a variable:
+<pre dir="rtl">متغير س = 1؛</pre>
 
-* Declaring a variable with no value (null): `متغير ج = عدم؛`
+* Declaring a variable with no value (null):
+<pre dir="rtl">متغير ج = عدم؛</pre>
 
-* Assigning a value to declared variable: `ب = 1؛`
+* Assigning a value to declared variable:
+<pre dir="rtl">ب = 1؛</pre>
 
-* Declaring a constant: `ثابت باي = 3.14؛`
+* Declaring a constant:
+<pre dir="rtl">ثابت باي = 3.14؛</pre>
 
 * Print value:
-`أكتب("مرحبا بالعالم!")؛`
+<pre dir="rtl">اكتب("مرحبا بالعالم!")؛</pre>
 
 * Return value:
-`أرجع "مرحبا بالعالم"؛`
+<pre dir="rtl">ارجع "مرحبا بالعالم"؛</pre>
 
-* Single line comment: `هذا تعليق \\`
+* Single line comment:
+<pre dir="rtl"># هذا تعليق</pre>
 
 * If statement: 
-> <div dir="rtl">
-> إذا (شرط) { <br>
-> }
-> </div>
+<pre dir="rtl">
+اذا (شرط) {
+
+}
+</pre>
 
 * If-else statement: 
-> <div dir="rtl">
-> إذا (شرط) { <br>
-> } <br>
-> غيره { <br>
-> }
-> </div>
+<pre dir="rtl">
+اذا (شرط) {
+
+}
+والا {
+
+}
+</pre>
 
 * While loop:
-> <div dir="rtl">
-> طالما (شرط) { <br>
-> }
-> </div>
-> </div>
-</div>
+<pre dir="rtl">
+طالما (شرط) {
+
+}
+</pre>
 
 * For loop:
-> <div dir="rtl">
-> بـ (متغير أ = 0؛ أ < 10؛ أ = أ + 1) { <br>
-> }
-> </div>
-> </div>
-</div>
+<pre dir="rtl">
+كرر (متغير ع = 0؛ ع < 10؛ ع++) {
+
+}
+</pre>
 
 * Function:
-> <div dir="rtl">
-> دالة إجمع(أ، ب) { <br>
-> متغير جواب = أ + ب؛ <br>
-> أرجع جواب؛ <br>
-> }
-> </div>
-</div>
+<pre dir="rtl">
+دالة اجمع(ا، ب) {
+    ارجع ا + ب؛
+}
+</pre>
 
 * Class:
-> <div dir="rtl">
-> صنف إنسان { <br>
-> دالة إنسان() { <br>
->     } <br>
-> } <br>
-> </div>
-</div>
+<pre dir="rtl">
+صنف انسان {
+    دالة انسان () {
+
+    }
+}
+</pre>
 
 * Instantiating a class:
-`متغير أحمد = إنشاء إنسان()؛`
+<pre dir="rtl">
+متغير محمد = انشئ انسان()؛
+</pre>
 
 * boolean values: `صحيح` or `خطأ`
 
